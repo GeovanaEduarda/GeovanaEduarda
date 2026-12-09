@@ -24,13 +24,13 @@
   <img src="https://skillicons.dev/icons?i=python,js,html,css,php,mysql,linux,windows,git,github,vscode&theme=dark" alt="Ícones das tecnologias e ferramentas estudadas" />
 </p>
 
-## 📊 Linguagens dos meus repositórios
+## 🥧 Gráficos de linguagens
 
 <p align="center">
-  <img src="./assets/painel-estudos.svg" width="100%" alt="Gráfico das linguagens principais dos repositórios públicos e dos projetos em destaque" />
+  <img src="./assets/painel-estudos.svg" width="100%" alt="Gráficos de pizza com a distribuição de linguagens nos repositórios públicos e em cada projeto em destaque" />
 </p>
 
-<sub>Os percentuais do gráfico geral representam a quantidade de repositórios em que cada linguagem é a principal, não a proporção de linhas de código. Repositórios vazios ou sem linguagem identificada não entram nessa contagem.</sub>
+<sub>Os gráficos consideram a quantidade de arquivos de código identificados pelas extensões em cada repositório. Isso é uma estimativa por quantidade de arquivos, não por linhas ou bytes de código. Repositórios vazios não entram no gráfico geral; o Sistema de Cardápio aparece sem distribuição porque seu repositório público ainda não contém arquivos.</sub>
 
 ---
 
