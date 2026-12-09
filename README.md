@@ -1,66 +1,73 @@
-# Geovana Eduarda
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=120&color=0:101827,100:00BFA6&text=GEOVANA%20EDUARDA&fontColor=FFFFFF&fontSize=36&fontAlignY=50" width="100%" alt="Cabeçalho Geovana Eduarda" />
+  <img src="./assets/banner-perfil.svg" width="100%" alt="Geovana Eduarda — Desenvolvimento de Sistemas e Cibersegurança" />
 </p>
 
 <p align="center">
-  <strong>Estudante de Desenvolvimento de Sistemas · Foco em Cibersegurança</strong>
+  <strong>ESTUDANTE DE DESENVOLVIMENTO DE SISTEMAS</strong>
+  <br/>
+  <sub>Construindo projetos, explorando tecnologia e aprendendo a proteger sistemas.</sub>
 </p>
 
 ---
 
-## 🔐 Sobre mim
+## 01 · Sobre mim
 
-- 🎓 Cursando o 3º ano de **Desenvolvimento de Sistemas** no SENAI.
-- 🔒 Meu foco atual de estudos é **Cibersegurança**.
-- 💻 Tenho experiência prática com desenvolvimento de interfaces e aplicações.
-- 🧠 Também estudo lógica de programação, APIs e bancos de dados.
-- 🚀 Gosto de aprender desenvolvendo projetos e experimentando novas tecnologias.
+Sou estudante do 3º ano de **Desenvolvimento de Sistemas no SENAI**. Atualmente, estou direcionando meus estudos para **Cibersegurança**, sem deixar de praticar desenvolvimento, lógica de programação e banco de dados.
 
-## 🧰 Tecnologias e ferramentas
+Tenho interesse em entender como as aplicações funcionam, identificar problemas e desenvolver soluções na prática.
+
+## 02 · Tecnologias e ferramentas
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,php,mysql,linux,windows,git,github,vscode&theme=dark" alt="Ícones das tecnologias e ferramentas estudadas" />
+  <img src="./assets/tecnologias.svg" width="100%" alt="Painel de linguagens e ferramentas estudadas" />
 </p>
 
-## 🥧 Gráficos de linguagens
+## 03 · Linguagens nos meus repositórios
 
 <p align="center">
-  <img src="./assets/painel-estudos.svg" width="100%" alt="Gráficos de pizza com a distribuição de linguagens nos repositórios públicos e em cada projeto em destaque" />
+  <img src="./assets/painel-estudos.svg" width="100%" alt="Gráficos de pizza das linguagens encontradas nos repositórios públicos e nos projetos em destaque" />
 </p>
 
-<sub>Os gráficos consideram a quantidade de arquivos de código identificados pelas extensões em cada repositório. Isso é uma estimativa por quantidade de arquivos, não por linhas ou bytes de código. Repositórios vazios não entram no gráfico geral; o Sistema de Cardápio aparece sem distribuição porque seu repositório público ainda não contém arquivos.</sub>
+<sub>Distribuição calculada pela quantidade de arquivos de código identificados por extensão nos repositórios públicos. Os percentuais não representam linhas de código. Repositórios vazios não entram no gráfico geral.</sub>
 
----
-
-## ⭐ Projetos em destaque
+## 04 · Projetos em destaque
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🥋 Dojo Ventura — Site</h3>
-      <p>Site de apresentação da equipe de alto rendimento do karatê de Regente Feijó, reunindo informações sobre atletas e a trajetória da equipe.</p>
+      <h3>🥋 DOJO VENTURA · SITE</h3>
+      <p>Portfólio da equipe de alto rendimento do karatê de Regente Feijó, com apresentação dos atletas, trajetória e conquistas.</p>
+      <sub>DESENVOLVIMENTO WEB</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>⚙️ Dojo Ventura — Administração</h3>
-      <p>Painel administrativo relacionado ao projeto Dojo Ventura, voltado à organização e ao gerenciamento do conteúdo do site.</p>
+      <h3>⚙️ DOJO VENTURA · ADMIN</h3>
+      <p>Painel administrativo para organização e gerenciamento dos conteúdos relacionados ao site da equipe.</p>
+      <sub>SISTEMA WEB · BANCO DE DADOS</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🍽️ Sistema de Cardápio</h3>
-      <p>Sistema de cardápio digital e gestão de pedidos para restaurantes, com área de acompanhamento e organização dos pedidos.</p>
+      <h3>🍽️ CARDÁPIO INTELIGENTE</h3>
+      <p>Plataforma de cardápio digital e gestão de pedidos para restaurantes, com acompanhamento e organização dos pedidos.</p>
+      <sub>DESENVOLVIMENTO FULL STACK</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>🧩 RegenMak</h3>
-      <p>Projeto de desenvolvimento presente no meu portfólio, que representa minha experiência prática com programação.</p>
+      <h3>🧩 REGENMAK</h3>
+      <p>Projeto de desenvolvimento web com foco na apresentação de uma iniciativa de reaproveitamento e transformação de máquinas.</p>
+      <sub>DESENVOLVIMENTO WEB</sub>
     </td>
   </tr>
 </table>
 
+## 05 · Atualmente
+
+- 🔐 Aprofundando meus estudos em Cibersegurança.
+- 💻 Praticando desenvolvimento e lógica de programação.
+- 🧠 Explorando APIs, sistemas e bancos de dados.
+- 🚀 Transformando aprendizado em projetos.
+
 ---
 
 <p align="center">
-  <sub>Obrigada por visitar meu perfil! Sempre aprendendo, praticando e evoluindo. 🔐</sub>
+  <sub>OBRIGADA POR VISITAR MEU PERFIL · SEMPRE EM EVOLUÇÃO</sub>
 </p>
