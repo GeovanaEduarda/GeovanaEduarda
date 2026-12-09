@@ -24,18 +24,10 @@
   <img src="https://skillicons.dev/icons?i=python,js,html,css,php,mysql,linux,windows,git,github,vscode&theme=dark" alt="Ícones das tecnologias e ferramentas estudadas" />
 </p>
 
-## 📊 Estatísticas do GitHub
+## 📊 Áreas de estudo
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=GeovanaEduarda&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D1B2&icon_color=00D1B2&text_color=E6EDF3&include_all_commits=true" width="100%" alt="Estatísticas do perfil no GitHub" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GeovanaEduarda&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=00D1B2&text_color=E6EDF3" width="100%" alt="Gráfico das linguagens mais utilizadas" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=GeovanaEduarda&bg_color=0D1117&color=E6EDF3&line=00D1B2&point=FF8A5B&area=true&hide_border=true&custom_title=Atividade%20no%20GitHub" width="100%" alt="Gráfico de atividade e contribuições no GitHub" />
+  <img src="./assets/painel-estudos.svg" width="100%" alt="Painel visual com minhas áreas de estudo e tecnologias" />
 </p>
 
 ---
