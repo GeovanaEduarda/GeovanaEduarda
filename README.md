@@ -24,11 +24,13 @@
   <img src="https://skillicons.dev/icons?i=python,js,html,css,php,mysql,linux,windows,git,github,vscode&theme=dark" alt="Ícones das tecnologias e ferramentas estudadas" />
 </p>
 
-## 📊 Áreas de estudo
+## 📊 Linguagens dos meus repositórios
 
 <p align="center">
-  <img src="./assets/painel-estudos.svg" width="100%" alt="Painel visual com minhas áreas de estudo e tecnologias" />
+  <img src="./assets/painel-estudos.svg" width="100%" alt="Gráfico das linguagens principais dos repositórios públicos e dos projetos em destaque" />
 </p>
+
+<sub>Os percentuais do gráfico geral representam a quantidade de repositórios em que cada linguagem é a principal, não a proporção de linhas de código. Repositórios vazios ou sem linguagem identificada não entram nessa contagem.</sub>
 
 ---
 
