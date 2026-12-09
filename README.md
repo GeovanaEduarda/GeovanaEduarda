@@ -25,7 +25,7 @@ Tenho interesse em entender como as aplicações funcionam, identificar problema
 ## 03 · Linguagens nos meus repositórios
 
 <p align="center">
-  <img src="./assets/painel-estudos.svg" width="100%" alt="Gráficos de pizza das linguagens encontradas nos repositórios públicos e nos projetos em destaque" />
+  <img src="./assets/painel-estudos.svg" width="100%" alt="Gráfico de pizza com a distribuição geral das linguagens nos repositórios públicos" />
 </p>
 
 <sub>Distribuição calculada pela quantidade de arquivos de código identificados por extensão nos repositórios públicos. Os percentuais não representam linhas de código. Repositórios vazios não entram no gráfico geral.</sub>
