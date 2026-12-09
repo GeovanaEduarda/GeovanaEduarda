@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180" role="img" aria-labelledby="t d">
+<title id="t">Tecnologias e ferramentas</title><desc id="d">Lista visual de linguagens, banco de dados, sistemas e ferramentas estudadas.</desc>
+<rect width="1000" height="180" rx="18" fill="#101b2a" stroke="#263c50"/>
+<text x="28" y="36" fill="#57e4cf" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">LINGUAGENS</text>
+<g font-family="Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle">
+<rect x="28" y="54" width="135" height="42" rx="9" fill="#28364f"/><text x="95" y="80" fill="#aab7e8">PYTHON</text>
+<rect x="174" y="54" width="145" height="42" rx="9" fill="#3b3520"/><text x="246" y="80" fill="#f1d65c">JAVASCRIPT</text>
+<rect x="330" y="54" width="105" height="42" rx="9" fill="#482d29"/><text x="382" y="80" fill="#ff8c68">HTML</text>
+<rect x="446" y="54" width="105" height="42" rx="9" fill="#352b4a"/><text x="498" y="80" fill="#c4a5ed">CSS</text>
+<rect x="562" y="54" width="105" height="42" rx="9" fill="#27344b"/><text x="614" y="80" fill="#aab7e8">PHP</text>
+<rect x="678" y="54" width="130" height="42" rx="9" fill="#263e45"/><text x="743" y="80" fill="#73d4d0">MYSQL</text>
+<rect x="819" y="54" width="153" height="42" rx="9" fill="#263b32"/><text x="895" y="80" fill="#8cdb9f">LINUX</text>
+</g>
+<text x="28" y="133" fill="#57e4cf" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">FERRAMENTAS</text>
+<g font-family="Arial,sans-serif" font-size="14" fill="#d9e4ee">
+<text x="174" y="137">Git</text><circle cx="215" cy="132" r="3" fill="#57e4cf"/>
+<text x="234" y="137">GitHub</text><circle cx="300" cy="132" r="3" fill="#57e4cf"/>
+<text x="320" y="137">VS Code</text><circle cx="395" cy="132" r="3" fill="#57e4cf"/>
+<text x="416" y="137">Windows</text><circle cx="500" cy="132" r="3" fill="#57e4cf"/>
+<text x="520" y="137">APIs</text><circle cx="570" cy="132" r="3" fill="#57e4cf"/>
+<text x="590" y="137">Banco de dados</text>
+</g></svg>
