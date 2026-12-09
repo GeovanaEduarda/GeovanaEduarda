@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="t d">
+<title id="t">Geovana Eduarda — Desenvolvimento e Cibersegurança</title><desc id="d">Banner escuro com detalhes em verde-água, grade tecnológica e identidade visual de desenvolvedora.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080d18"/><stop offset="1" stop-color="#14283a"/></linearGradient><linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00e0bd"/><stop offset="1" stop-color="#6b7cff"/></linearGradient><pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#8ca4b8" stroke-opacity=".09"/></pattern></defs>
+<rect width="1000" height="330" rx="24" fill="url(#bg)"/><rect width="1000" height="330" rx="24" fill="url(#grid)"/>
+<circle cx="840" cy="155" r="180" fill="#00dfbd" opacity=".05"/><circle cx="840" cy="155" r="125" fill="none" stroke="#00dfbd" stroke-opacity=".22"/><circle cx="840" cy="155" r="92" fill="none" stroke="#6b7cff" stroke-opacity=".35" stroke-dasharray="5 9"/>
+<path d="M790 155l34 34 70-78" fill="none" stroke="url(#neon)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="58" y="83" fill="#59e7d0" font-family="Arial,sans-serif" font-size="14" letter-spacing="4">PORTFÓLIO • GITHUB</text>
+<text x="56" y="151" fill="#f5f8fc" font-family="Arial,sans-serif" font-size="51" font-weight="700">GEOVANA EDUARDA</text>
+<rect x="58" y="177" width="5" height="58" rx="2" fill="url(#neon)"/>
+<text x="80" y="200" fill="#e7eef7" font-family="Arial,sans-serif" font-size="21">Desenvolvimento de Sistemas</text>
+<text x="80" y="229" fill="#9db2c4" font-family="Arial,sans-serif" font-size="17">FOCO ATUAL: CIBERSEGURANÇA</text>
+<text x="58" y="292" fill="#66849a" font-family="monospace" font-size="13">&lt; aprender  •  construir  •  proteger /&gt;</text>
+<text x="917" y="302" fill="#59e7d0" font-family="monospace" font-size="13" text-anchor="end">01 / 01</text>
+</svg>
