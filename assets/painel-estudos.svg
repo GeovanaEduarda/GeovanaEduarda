@@ -1,29 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="310" viewBox="0 0 900 310" role="img" aria-labelledby="title desc">
-  <title id="title">Painel de estudos de Geovana Eduarda</title>
-  <desc id="desc">Painel visual com foco em cibersegurança, programação e ferramentas de desenvolvimento.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101827"/><stop offset="1" stop-color="#172b3b"/></linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00bfa6"/><stop offset="1" stop-color="#48d6c2"/></linearGradient>
-  </defs>
-  <rect width="900" height="310" rx="20" fill="url(#bg)"/>
-  <circle cx="830" cy="35" r="110" fill="#00bfa6" opacity=".07"/>
-  <text x="38" y="48" fill="#f4f7fb" font-family="Arial,sans-serif" font-size="23" font-weight="700">MEU PAINEL DE ESTUDOS</text>
-  <text x="38" y="74" fill="#9fb2c3" font-family="Arial,sans-serif" font-size="13">Áreas e tecnologias que fazem parte da minha jornada</text>
-  <rect x="38" y="100" width="260" height="165" rx="14" fill="#1d3445" stroke="#285064"/>
-  <text x="60" y="139" fill="#4de0ca" font-family="Arial,sans-serif" font-size="28">⌁</text>
-  <text x="60" y="174" fill="#ffffff" font-family="Arial,sans-serif" font-size="18" font-weight="700">Cibersegurança</text>
-  <text x="60" y="200" fill="#b7c7d4" font-family="Arial,sans-serif" font-size="13">Foco atual de aprendizado</text>
-  <rect x="60" y="222" width="205" height="5" rx="3" fill="#304c5d"/>
-  <rect x="60" y="222" width="205" height="5" rx="3" fill="url(#accent)"/>
-  <rect x="320" y="100" width="260" height="165" rx="14" fill="#1d3445" stroke="#285064"/>
-  <text x="342" y="139" fill="#4de0ca" font-family="Arial,sans-serif" font-size="25">⌨</text>
-  <text x="342" y="174" fill="#ffffff" font-family="Arial,sans-serif" font-size="18" font-weight="700">Programação</text>
-  <text x="342" y="200" fill="#b7c7d4" font-family="Arial,sans-serif" font-size="13">Python · JavaScript · PHP</text>
-  <text x="342" y="225" fill="#b7c7d4" font-family="Arial,sans-serif" font-size="13">HTML · CSS · MySQL</text>
-  <rect x="602" y="100" width="260" height="165" rx="14" fill="#1d3445" stroke="#285064"/>
-  <text x="624" y="139" fill="#4de0ca" font-family="Arial,sans-serif" font-size="25">⚙</text>
-  <text x="624" y="174" fill="#ffffff" font-family="Arial,sans-serif" font-size="18" font-weight="700">Ferramentas</text>
-  <text x="624" y="200" fill="#b7c7d4" font-family="Arial,sans-serif" font-size="13">Linux · Git · GitHub</text>
-  <text x="624" y="225" fill="#b7c7d4" font-family="Arial,sans-serif" font-size="13">VS Code · Windows</text>
-  <text x="38" y="291" fill="#7893a6" font-family="Arial,sans-serif" font-size="11">Painel de áreas de estudo — não representa métricas de contribuição do GitHub.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="720" viewBox="0 0 980 720" role="img" aria-labelledby="t d">
+<title id="t">Linguagens dos repositórios públicos de Geovana Eduarda</title>
+<desc id="d">Gráfico de linguagem principal detectada em seis repositórios públicos com código: PHP em três, Java em um, HTML em um e CSS em um. Inclui as linguagens principais dos projetos em destaque.</desc>
+<rect width="980" height="720" rx="22" fill="#0f1724"/>
+<text x="42" y="55" fill="#f4f7fb" font-family="Arial,sans-serif" font-size="27" font-weight="700">LINGUAGENS NO GITHUB</text>
+<text x="42" y="83" fill="#9fb2c3" font-family="Arial,sans-serif" font-size="14">Visão dos repositórios públicos · linguagem principal detectada pelo GitHub</text>
+<rect x="38" y="112" width="904" height="275" rx="17" fill="#172638" stroke="#294052"/>
+<text x="66" y="151" fill="#ffffff" font-family="Arial,sans-serif" font-size="19" font-weight="700">Distribuição por repositório</text>
+<text x="66" y="175" fill="#91a6b8" font-family="Arial,sans-serif" font-size="12">6 repositórios com linguagem principal identificada</text>
+<g font-family="Arial,sans-serif" font-size="14" fill="#dce7ef">
+<text x="68" y="222">PHP</text><rect x="180" y="204" width="570" height="23" rx="7" fill="#253b4d"/><rect x="180" y="204" width="570" height="23" rx="7" fill="#8892bf"/><text x="770" y="222" fill="#ffffff" font-weight="700">3 · 50%</text>
+<text x="68" y="270">Java</text><rect x="180" y="252" width="570" height="23" rx="7" fill="#253b4d"/><rect x="180" y="252" width="190" height="23" rx="7" fill="#f89820"/><text x="770" y="270" fill="#ffffff" font-weight="700">1 · 16,7%</text>
+<text x="68" y="318">HTML</text><rect x="180" y="300" width="570" height="23" rx="7" fill="#253b4d"/><rect x="180" y="300" width="190" height="23" rx="7" fill="#e34f26"/><text x="770" y="318" fill="#ffffff" font-weight="700">1 · 16,7%</text>
+<text x="68" y="366">CSS</text><rect x="180" y="348" width="570" height="23" rx="7" fill="#253b4d"/><rect x="180" y="348" width="190" height="23" rx="7" fill="#663399"/><text x="770" y="366" fill="#ffffff" font-weight="700">1 · 16,7%</text>
+</g>
+<rect x="38" y="410" width="904" height="270" rx="17" fill="#172638" stroke="#294052"/>
+<text x="66" y="450" fill="#ffffff" font-family="Arial,sans-serif" font-size="19" font-weight="700">Projetos em destaque</text>
+<g font-family="Arial,sans-serif">
+<rect x="66" y="475" width="405" height="75" rx="12" fill="#20364a"/>
+<text x="86" y="504" fill="#ffffff" font-size="16" font-weight="700">Dojo Ventura — Site</text><text x="86" y="530" fill="#4de0ca" font-size="14">PHP · linguagem principal</text>
+<rect x="493" y="475" width="420" height="75" rx="12" fill="#20364a"/>
+<text x="513" y="504" fill="#ffffff" font-size="16" font-weight="700">Dojo Ventura — Administração</text><text x="513" y="530" fill="#4de0ca" font-size="14">PHP · linguagem principal</text>
+<rect x="66" y="565" width="405" height="75" rx="12" fill="#20364a"/>
+<text x="86" y="594" fill="#ffffff" font-size="16" font-weight="700">Sistema de Cardápio</text><text x="86" y="620" fill="#f5c66b" font-size="14">Sem código publicado no repositório</text>
+<rect x="493" y="565" width="420" height="75" rx="12" fill="#20364a"/>
+<text x="513" y="594" fill="#ffffff" font-size="16" font-weight="700">RegenMak</text><text x="513" y="620" fill="#c5a4e8" font-size="14">CSS · linguagem principal</text>
+</g>
+<text x="42" y="704" fill="#8196a8" font-family="Arial,sans-serif" font-size="11">Fonte: metadados públicos dos repositórios no GitHub. Percentuais = quantidade de repositórios, não linhas de código.</text>
 </svg>
